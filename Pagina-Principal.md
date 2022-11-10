@@ -98,6 +98,9 @@ De hecho, con este proyecto es posible utilizar cualquier impresora esc pos. El 
 
 ![image](https://user-images.githubusercontent.com/36972746/200974426-3bce7ce0-5878-4e66-a9bb-2ff270e29716.png)
 
+![image](https://user-images.githubusercontent.com/36972746/200974590-c8fb1d2a-6206-47b4-8efc-9c6802099c29.png)
+
+
 
 
 
