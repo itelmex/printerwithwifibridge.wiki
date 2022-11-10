@@ -7,21 +7,20 @@ The goal for this wiki is the document process for personal project with jeeplab
 La meta de este wiki es documentar el proceso de un proyecto personal con el wifi bridge creado por Jeeplabs para los microcontroladores wifi esp8266 y
 la impresora esc pos. Yo use esta experiencia para un sistema creado con basic for android (B4A), Java y scripts de PHP.
 
-**Un vistazo General:**
+****Un vistazo General:****
 
-Una foto general debe incluir la impresora esc pos conectada al modulo esp8266 (en mi caso use un Wemos D1 R1 pero puede ser cualquiera, inclusive el
-esp01) a traves de un modulo TTL-RS232 para el acondicionamiento de voltajes, ya que los esp8266 tienen solo niveles TTL. 
+Una foto panorámica del proyecto que tratamos debe incluir una impresora esc pos conectada al módulo esp8266 (en mi caso use un esp8266 Wemos D1 R1 pero puede ser cualquier modulo con el chip esp8266, inclusive el esp01) a través de un módulo TTL-RS232 para el acondicionamiento de voltajes, ya que los esp8266 tienen solo niveles TTL. 
 
-El esp8266 debe grabarse con el firmware del jeelabs wifi bridge. Una vez grabado, el firmware funciona como un access point con el nombre ESPXXXXX
-y al conectarnos a el con el celular o una computadora nos proporcionara la direccion ip 192.168.4.1 para conectarnos via navegador. Entraremos a un
-grupo de amigables paginas de configuracion y monitoreo.  Estan explicadas a detalle en la pagina de github de jeelabs.
+_El esp8266 debe grabarse con el firmware del jeelabs wifi bridge_. Una vez hecho esto, el firmware funciona como un Access point con el nombre ESPXXXXX
+al que debemos conectarnos con el celular o una computadora. Al hacerlo, nos proporcionara la dirección ip 192.168.4.1 para configurarlo vía navegador. Entraremos a un grupo de amigables páginas de configuración y monitoreo.  Están explicadas a detalle en la pagina de github de jeelabs.
 
-Una vez configurada la conexion a una red como cliente (STA), el esp8266 se conecta a la red y toma ahora una ip de la propia red. Con esta ip podremos
-entrar de nuevo a las paginas de configuracion y, adicionalmente, con la impresora conectada, podremos mandar a imprimir a la direccion con el puerto 23 una vez configurado en la pagina del wifibridge el pin de salida de telnet.
+Una vez configurada la conexion a una red como cliente (STA), el esp8266 se conecta ahora a la red que hayamos configurado y toma ahora una ip de la propia red. Con esta dirección ip podremos entrar de nuevo a las páginas de configuración y, adicionalmente, con la impresora conectada, podremos mandar a imprimir a la dirección ip con el puerto 23, una vez configurado en la pagina del wifibridge el pin de salida de telnet para el esp8266.
 
-En mi caso, configure una impresora wifi en windows 10 y funciono. Asi mismo hice un programa que me enviaba cadenas de comandos esc pos al puerto serial virtual, eligiendo la impresora generica de windows 10 y tambien funciono. La tercera prueba fue enviar a imprimir desde una app creada en basic for android que creaba una conexion telnet al puerto 23 con el modulo esp8266 con el firmware de wifibridge cargado previamente.
+En mi caso, configure una impresora wifi en Windows 10 y funcionó. Así mismo hice un programa que enviaba cadenas de comandos esc pos al puerto serial virtual, eligiendo una impresora genérica de Windows 10 y también funcionó. La tercera prueba fue enviar a imprimir desde una app creada en Basic for Android que abría una conexión telnet al puerto 23 con el módulo esp8266 con el firmware de wifibridge cargado previamente.
 
-Una vez abierta la sesion telnet con el modulo desde mi app es sumamente estable y transparente la impresion. Puede enviar todo tipo de comandos esc pos y todos los proceso tal cual hubiese conectado la impresora directamente con un cable.
+Una vez abierta la sesión telnet con el módulo desde la app es sumamente estable y transparente la impresión. Pude enviar todo tipo de comandos esc pos y todos los proceso tal cual hubiese conectado la impresora directamente con un cable.
+
+Intenté enviar códigos de barras y, todo lo que pude enviar a través de un cable directo lo pude hacer también por el puente.
 
  
 
