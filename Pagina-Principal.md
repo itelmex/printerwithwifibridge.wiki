@@ -7,6 +7,10 @@ The goal for this wiki is the document process for personal project with jeeplab
 La meta de este wiki es documentar el proceso de un proyecto personal con el wifi bridge creado por Jeeplabs para los microcontroladores wifi esp8266 y
 la impresora esc pos. Yo use esta experiencia para un sistema creado con basic for android (B4A), Java y scripts de PHP.
 
+
+***
+
+
 ****Un vistazo General:****
 
 Una foto panorámica del proyecto que tratamos debe incluir una impresora esc pos conectada al módulo esp8266 (en mi caso use un esp8266 Wemos D1 R1 pero puede ser cualquier modulo con el chip esp8266, inclusive el esp01) a través de un módulo TTL-RS232 para el acondicionamiento de voltajes, ya que los esp8266 tienen solo niveles TTL. 
