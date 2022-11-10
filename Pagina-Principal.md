@@ -76,7 +76,7 @@ HW VSP3: [https://www.hw-group.com/software/hw-...](https://www.youtube.com/redi
 **Adding a Printer:**
 
 The esc/pos printer is epson. The model is TM88II and just now is discontinued but for my aplication is perfect because i need to print barcodes with the
-folio number.
+folio number and some text, only.
 
 At fact, with this project is possible to use any esc pos printer. The requeriment is only the serial port, TTL or RS232, adding Level shift module.
 The interface between the esp8266 and the printer is only the shift level module. This came with db9 connector and, for the other side, only need two 
