@@ -106,5 +106,18 @@ De hecho, con este proyecto es posible utilizar cualquier impresora esc pos. El 
 https://forum.arduino.cc/t/impresora-termica-epson/664167
 
 
+When the electronic part is cover we pass to the Esp8266.
+
+**ESP8266 like wifibridge:**
+
+There are to many references about the wifi bridge. Some links:
+
+https://github.com/jeelabs/esp-link
+
+The programming procedure for the esp8266 is very easy using this page:
+
+(El procedimiento para programar el esp8266 con el firmware wifibridge es sencillo usando la informacion en esta pagina):
+
+
 
 
