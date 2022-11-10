@@ -101,6 +101,10 @@ De hecho, con este proyecto es posible utilizar cualquier impresora esc pos. El 
 ![image](https://user-images.githubusercontent.com/36972746/200974590-c8fb1d2a-6206-47b4-8efc-9c6802099c29.png)
 
 
+**All about the printer connect experience at this page (Todo acerca de la experiencia de conectar la impresora en esta pagina):**
+
+https://forum.arduino.cc/t/impresora-termica-epson/664167
+
 
 
 
