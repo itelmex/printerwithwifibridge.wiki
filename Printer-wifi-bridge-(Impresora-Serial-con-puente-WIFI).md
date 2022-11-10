@@ -27,6 +27,8 @@ Una vez abierta la sesión telnet con el módulo desde la app es sumamente estab
 Intenté enviar códigos de barras y, todo lo que pude enviar a través de un cable directo lo pude hacer también por el puente.
 
  
+***
+
 
 
 Video explanation the system (Video explicativo del sistema):
