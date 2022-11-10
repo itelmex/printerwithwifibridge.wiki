@@ -11,6 +11,66 @@ Video explanation the system (Video explicativo del sistema):
 
 [Esplink](https://www.youtube.com/watch?v=mtazgora9xE)
 
+**Youtube video text:**
+
+In this video I'll show you how to setup and configure [#ESPLINK](https://www.youtube.com/hashtag/esplink) on an ESP8266 ESP-01 to act as a transparent serial to Wi-Fi bridge. ESP-LINK is used to send and receive serial data/commands from an Arduino UNO (or potentially any serial device) over a WLAN. Additionally, ESP-LINK enables us to program our micro-controller platform over the air!
+
+I give an overview of how to flash the firmware to your ESP8266 device as well as a brief tour on all the features ESP-LINK offers. How to setup and configure virtual COM ports on a PC using opensource and freeware software such as [#com0com](https://www.youtube.com/hashtag/com0com), [#com2tcp](https://www.youtube.com/hashtag/com2tcp) and HW Virtual Serial Port.
+
+And lastly how to integrate and test all these systems together so you are able to see data fly over the air!
+
+Once you're up and running, you can take this further and develop the system suit your specific needs.
+
+[0:07](https://www.youtube.com/watch?v=mtazgora9xE&t=7s) Introduction
+[0:56](https://www.youtube.com/watch?v=mtazgora9xE&t=56s) Potential Applications
+[1:21](https://www.youtube.com/watch?v=mtazgora9xE&t=81s) System Diagram
+[2:01](https://www.youtube.com/watch?v=mtazgora9xE&t=121s) How to Program and Flash an ESP8266 ESP-01
+[2:30](https://www.youtube.com/watch?v=mtazgora9xE&t=150s) Flashing ESP-LINK
+[4:46](https://www.youtube.com/watch?v=mtazgora9xE&t=286s) Configuring ESP-LINK
+[8:48](https://www.youtube.com/watch?v=mtazgora9xE&t=528s) ESP-LINK Feature Overview
+[10:53](https://www.youtube.com/watch?v=mtazgora9xE&t=653s) Upgrading ESP-LINK Firmware OTA
+[11:18](https://www.youtube.com/watch?v=mtazgora9xE&t=678s) Using the ESP-LINK Web Server
+[11:37](https://www.youtube.com/watch?v=mtazgora9xE&t=697s) Circuit Diagram
+[13:30](https://www.youtube.com/watch?v=mtazgora9xE&t=810s) Testing ESP-LINK using a Putty + USB-Serial Programmer
+[14:12](https://www.youtube.com/watch?v=mtazgora9xE&t=852s) Arduino UNO Sketch for testing ESP-LINK
+[14:54](https://www.youtube.com/watch?v=mtazgora9xE&t=894s) Virtual COM Port System Diagram
+[15:20](https://www.youtube.com/watch?v=mtazgora9xE&t=920s) Virtual COM Port Application Options
+[15:37](https://www.youtube.com/watch?v=mtazgora9xE&t=937s) Setting up and configuring com0com + com2tcp
+[18:16](https://www.youtube.com/watch?v=mtazgora9xE&t=1096s) Testing ESP-LINK using Putty + com0com + com2tcp
+[18:55](https://www.youtube.com/watch?v=mtazgora9xE&t=1135s) Setting up and configuring HW VSP3 - Virtual Serial Port
+[20:25](https://www.youtube.com/watch?v=mtazgora9xE&t=1225s) Testing ESP-LINK using Putty + HW VSP3 + Arduino IDE Serial Monitor
+[21:55](https://www.youtube.com/watch?v=mtazgora9xE&t=1315s) Uploading a Sketch to the Arduino UNO over Wi-Fi
+[23:16](https://www.youtube.com/watch?v=mtazgora9xE&t=1396s) Fin
+
+com2tcp command: com2tcp --baud 115200 --ignore-dsr \\.\CNCB0 10.1.1.194 23
+
+GitHub: [https://github.com/SINConsulting/LabV...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa0NYWWNDR2hXOVBvSlFzaXo5WWZrOXVtVzVxQXxBQ3Jtc0tsMVdtU1VybjdJWnh4bkJELW43WUpRRUUweTUtTDJ5djlhM2J3Z1BIWG53MzdaOW1MbGNYWWh6ekdWZmpQOWJ3eHR6OWhYUkVnTXVDU1Z6ekpFc095bjlhYVVraWpmZEdlZ1hSb0h2Qm9EZzVLb3VpVQ&q=https%3A%2F%2Fgithub.com%2FSINConsulting%2FLabVIEW-Basics&v=mtazgora9xE)
+LBRY - [https://open.lbry.com/@SINConsulting](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbjV2RlE3bU5OcnJPLWtfemgxYkEyNk43anZKQXxBQ3Jtc0ttcndSRlhZWklEQU1CT1hET2JvOG5JM3BvQ1RIa2IycU9rY0Iyb3djckR3dDlLUXdhMnJrVWpibGlNdVc2TVpCLXBrckJFcm9NeU1YN0xUa25QZ0lITDNzaTVaeC1EMnUtOEZNNUFnRF9SUzRFb05OOA&q=https%3A%2F%2Fopen.lbry.com%2F%40SINConsulting&v=mtazgora9xE)
+LinkedIN - [https://www.linkedin.com/company/sinc...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbFA1OWxJNWxSX3JOOTdLVXhpaExrX3Y1STQxUXxBQ3Jtc0tuUHlPVUJQd2xVRXEtdVpTc0pXdjF1a08tSXBrdzlSblJrejZuQndVcnVTb3Qwem94UEdkMzNaNXI3dVFTNVZnbU9sU2xxSGFEQ29DTmZsVndaMzFfSHNDaE96Vm1LSExwZnMzcU5kbXF1cmtlUkZyTQ&q=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fsinconsulting&v=mtazgora9xE)
+Fiverr - [https://www.fiverr.com/share/WoPraX](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbFVzck1keVVGdnlIWTV4a2NfSlliTkFCTWRmUXxBQ3Jtc0tseUJGNHlFbF8yLTNXV3dGUTBSdmEydHY5TGExeVVrTWRIbnViMWZrX1NJRng1MmF4dF9vNTNxTjlRZk1ranZIdXJ4dXdXdW9aQUtRZmhsRUg1WFRYVlZFN2VValpoc3FnMElONHBVVE9LOEpLZEtnVQ&q=https%3A%2F%2Fwww.fiverr.com%2Fshare%2FWoPraX&v=mtazgora9xE)
+
+Contribute and ask questions here:
+[https://forums.ni.com/t5/LabVIEW/LabV...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqay1nSTN2WHV3Vm04RWdUV1lHOC02eFlIX2dBUXxBQ3Jtc0ttMzhINTdvSnp0YlF0Nmo5c01zYklkVnVQbWExM0hMUlZBZzdUeXlZaUYxVHYzRHVYQjdXRTJOekRRaTAwVVM2OHpKbS1saGxLS3ZTNVd6VTYyUUMyWkxVd2lCUC11T2g3WGFaVEttZDlGZnY2NXVoTQ&q=https%3A%2F%2Fforums.ni.com%2Ft5%2FLabVIEW%2FLabVIEW-Tutorials-Programming-an-Arduino-using-LINX%2Fm-p%2F3956614&v=mtazgora9xE)
+
+References:
+ESP-LINK: [https://github.com/jeelabs/esp-link](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa3J4eWNWTTJIT3RqVl84dXE4cFdoTEZrWXV0UXxBQ3Jtc0trMDBDUGx3VDFVRGJVYjJIcGtpRHhhTHlSS1djVFIwWWhDRzFOQU5hZy1MekRuNzBHckpObnZMRUo2cWJuV1VDMDd1YnNqQS14U3ZxUUpLMUEySXNQNGpiQWEza2ZtRjlOYWxyQUh3ZmlsejVKaWZOaw&q=https%3A%2F%2Fgithub.com%2Fjeelabs%2Fesp-link&v=mtazgora9xE)
+
+Flashing an ESP-01: [https://youtu.be/s-s0ttA4c_4](https://www.youtube.com/watch?v=s-s0ttA4c_4&t=0s)
+
+Boot Mode Selection: [https://github.com/espressif/esptool/...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbW52OEY0Nk10STEtUG5CcUtTRmJNd2d0b2hiUXxBQ3Jtc0tsamRLOGZOSWZ5ZDNQY0hXc2V5YlJ5YkRmX3R1R01CNVMzV0NFUVZhejhBejhKT1pHVWJmZ3JIVXZEZEhpVmdDNDNWdG1PNW8wN3FGT00tbXppa1Q4b1FmYmphcV8tM3JuZjdCdnRYODU2YmFQamQtYw&q=https%3A%2F%2Fgithub.com%2Fespressif%2Fesptool%2Fwiki%2FESP32-Boot-Mode-Selection&v=mtazgora9xE)
+
+Flashing tool: [https://www.espressif.com/en/support/...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbEd6aWRXNU5nMlVGV184YzROcXo0eDh6X3VhUXxBQ3Jtc0trQmUwekZsd0NCTEkzeGtGbkNuQVh2eVFpV0NSLVc5bmV2VUM0NWZzYjQ3LWFSblllUnpuTm5QanNxVkN6aDFJVUdfcHl5WHJhU1JlQ1RSUlcxemxkT3ZsMXRtOEUtTjV6VGtKLVZBRzl3RjZwakhZdw&q=https%3A%2F%2Fwww.espressif.com%2Fen%2Fsupport%2Fdownload%2Fother-tools&v=mtazgora9xE)
+
+MQTT: [https://1sheeld.com/mqtt-protocol/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbThUTXlLV2FDT3Y0dWdtQjNrSy1NTWhNZDlhZ3xBQ3Jtc0tuVmZMcHJSWFdnVFhhWmhOdkk1dmg1eTl4VHBrMkhNX2YweTY4R08xSEE1Ym5tSV9zejlmS3ViNkFPU1BZSVd4ZUNPWXJ5b3AzcWIwZjF0OWg4djdwdE9qcVFYcl9zcUFKeTc4Wkw2N2lZck8tXzgtaw&q=https%3A%2F%2F1sheeld.com%2Fmqtt-protocol%2F&v=mtazgora9xE)
+
+REST: [https://medium.com/@sagar.mane006/und...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa2RIc1dvM04yZXpLbFUwVmVMWUhjYm4tcE1LUXxBQ3Jtc0tuTDNlUDlLY1ZJWFJVYV9SZ0oxblJQbjlNYjNEVmhJZ2ZVYV9wTG4xSXN4QWZtc0hLY292SlBtTVZSZzVOdmlYYU04dGE2emJ5a0trdDltRVJLd1VjRXJ3a0h0SVo0aEpNNDR1VTdBZVRDMVFfRmFXaw&q=https%3A%2F%2Fmedium.com%2F%40sagar.mane006%2Funderstanding-rest-representational-state-transfer-85256b9424aa&v=mtazgora9xE)
+
+Putty: [https://www.putty.org/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbV95RHRVSnVBZTMwVlE1Q0w3ZENZSS1NdVFad3xBQ3Jtc0ttdUo4Y19PS1JyekpPb05IQ1pwb0JuTlJnVHpGVUw0SXpHbWthTjN4dG0yaWlFcnNvUDZRaVNnUTQzeHltOWtTYlVwYjE5bHBHZGRUbUdmeDZINWVkMzh2ZGlUYVg0UDVTUFVZcXRQSEFpNkg1bDRkVQ&q=https%3A%2F%2Fwww.putty.org%2F&v=mtazgora9xE)
+
+com0com: [https://sourceforge.net/projects/com0...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbjZoT1JWV3ZRQ3NkS1BUWGtpOWNtWHVLemFSZ3xBQ3Jtc0ttY1E0bG16VWlvaldhNDluT1hPREJPQTctcGhNcXdzdC1oOHZKNGRmVUM2Y3MxUnRYNlpEaTlhQjZFZks0alViNjlHM09Tcmdrdkh5MlJJMlR3TTU4LTJYQ056REVfcVlMTFpKQzN4U1Jub0pma1FIaw&q=https%3A%2F%2Fsourceforge.net%2Fprojects%2Fcom0com%2F&v=mtazgora9xE)
+
+HW VSP3: [https://www.hw-group.com/software/hw-...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbUczOVR1SEFYYl83ejJpcEVyOHlsUVlGWDFlQXxBQ3Jtc0ttNV9KRWRjbG45R1pCaFZvNkFyUzhmTlBkb2lxMlc0XzNXWkd6MXJ3Vm5VMUFLc09vS2FDLUt6dWJSUDEwX1VxMUZ5cGV5V0lTWjZ0RFAyUnN2Q2xOR29lVE9Ld2JreHBFcWJXaGJjaTV5SjNaR2Z2NA&q=https%3A%2F%2Fwww.hw-group.com%2Fsoftware%2Fhw-vsp3-virtual-serial-port&v=mtazgora9xE)
+
 
 
 
