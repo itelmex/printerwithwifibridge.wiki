@@ -71,6 +71,21 @@ com0com: [https://sourceforge.net/projects/com0...](https://www.youtube.com/redi
 
 HW VSP3: [https://www.hw-group.com/software/hw-...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbUczOVR1SEFYYl83ejJpcEVyOHlsUVlGWDFlQXxBQ3Jtc0ttNV9KRWRjbG45R1pCaFZvNkFyUzhmTlBkb2lxMlc0XzNXWkd6MXJ3Vm5VMUFLc09vS2FDLUt6dWJSUDEwX1VxMUZ5cGV5V0lTWjZ0RFAyUnN2Q2xOR29lVE9Ld2JreHBFcWJXaGJjaTV5SjNaR2Z2NA&q=https%3A%2F%2Fwww.hw-group.com%2Fsoftware%2Fhw-vsp3-virtual-serial-port&v=mtazgora9xE)
 
+(The last part no have traslation, sorry)
+
+**Adding a Printer:**
+
+The esc/pos printer is epson. The model is TM88II and just now is discontinued but for my aplication is perfect because i need to print barcodes with the
+folio number.
+
+At fact, with this project is possible to use any esc pos printer. The requeriment is only the serial port, TTL or RS232, adding Level shift module.
+The interface between the esp8266 and the printer is only the shift level module. This came with db9 connector and, for the other side, only need two 
+cables por the energy (5 volts and gnd) and one cable for the data TTL. The recepcion from the printer is opcional, because I use Null cable configuration. This for no need to manage the DSR/DTR handshaking protocol.
+
+
+
+
+
 
 
 
