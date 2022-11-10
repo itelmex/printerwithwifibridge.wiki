@@ -71,7 +71,7 @@ com0com: [https://sourceforge.net/projects/com0...](https://www.youtube.com/redi
 
 HW VSP3: [https://www.hw-group.com/software/hw-...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbUczOVR1SEFYYl83ejJpcEVyOHlsUVlGWDFlQXxBQ3Jtc0ttNV9KRWRjbG45R1pCaFZvNkFyUzhmTlBkb2lxMlc0XzNXWkd6MXJ3Vm5VMUFLc09vS2FDLUt6dWJSUDEwX1VxMUZ5cGV5V0lTWjZ0RFAyUnN2Q2xOR29lVE9Ld2JreHBFcWJXaGJjaTV5SjNaR2Z2NA&q=https%3A%2F%2Fwww.hw-group.com%2Fsoftware%2Fhw-vsp3-virtual-serial-port&v=mtazgora9xE)
 
-(The last part no have traslation, sorry)
+(The last part no have traslation, sorry)  (La seccion anterior la copie y pegue directamente de la descripcion del video y no tiene traduccion)
 
 **Adding a Printer:**
 
