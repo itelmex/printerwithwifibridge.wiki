@@ -83,6 +83,13 @@ The interface between the esp8266 and the printer is only the shift level module
 cables por the energy (5 volts and gnd) and one cable for the data TTL. The recepcion from the printer is opcional, because I use Null cable configuration. This for no need to manage the DSR/DTR handshaking protocol.
 
 
+**Agregando una Impresora**
+
+La impresora esc/pos es epson. El modelo es TM88II y ahora mismo está descontinuadoa pero para mi aplicación es perfecta porque solo necesito imprimir códigos de barras con el número de folio y algo de texto.
+
+De hecho, con este proyecto es posible utilizar cualquier impresora esc pos. El requerimiento es solo que el puerto sea serial, ya sea  TTL o RS232. Si es RS232, agregando el módulo de cambio de niveles se puede conectar. La interfaz entre el esp8266 y la impresora es solo dicho modulo que ya  viene con conector db9 y, por el otro lado, solo necesita dos cables para la energía (5 voltios y tierra) y un cable para los datos TTL. La recepción desde la impresora es opcional. Yo utilizo la configuración de cable nulo. Esto para no tener la necesidad de administrar el protocolo de protocolo de enlace DSR/DTR.
+
+
 
 
 
