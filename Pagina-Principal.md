@@ -7,6 +7,25 @@ The goal for this wiki is the document process for personal project with jeeplab
 La meta de este wiki es documentar el proceso de un proyecto personal con el wifi bridge creado por Jeeplabs para los microcontroladores wifi esp8266 y
 la impresora esc pos. Yo use esta experiencia para un sistema creado con basic for android (B4A), Java y scripts de PHP.
 
+**Un vistazo General:**
+
+Una foto general debe incluir la impresora esc pos conectada al modulo esp8266 (en mi caso use un Wemos D1 R1 pero puede ser cualquiera, inclusive el
+esp01) a traves de un modulo TTL-RS232 para el acondicionamiento de voltajes, ya que los esp8266 tienen solo niveles TTL. 
+
+El esp8266 debe grabarse con el firmware del jeelabs wifi bridge. Una vez grabado, el firmware funciona como un access point con el nombre ESPXXXXX
+y al conectarnos a el con el celular o una computadora nos proporcionara la direccion ip 192.168.4.1 para conectarnos via navegador. Entraremos a un
+grupo de amigables paginas de configuracion y monitoreo.  Estan explicadas a detalle en la pagina de github de jeelabs.
+
+Una vez configurada la conexion a una red como cliente (STA), el esp8266 se conecta a la red y toma ahora una ip de la propia red. Con esta ip podremos
+entrar de nuevo a las paginas de configuracion y, adicionalmente, con la impresora conectada, podremos mandar a imprimir a la direccion con el puerto 23 una vez configurado en la pagina del wifibridge el pin de salida de telnet.
+
+En mi caso, configure una impresora wifi en windows 10 y funciono. Asi mismo hice un programa que me enviaba cadenas de comandos esc pos al puerto serial virtual, eligiendo la impresora generica de windows 10 y tambien funciono. La tercera prueba fue enviar a imprimir desde una app creada en basic for android que creaba una conexion telnet al puerto 23 con el modulo esp8266 con el firmware de wifibridge cargado previamente.
+
+Una vez abierta la sesion telnet con el modulo desde mi app es sumamente estable y transparente la impresion. Puede enviar todo tipo de comandos esc pos y todos los proceso tal cual hubiese conectado la impresora directamente con un cable.
+
+ 
+
+
 Video explanation the system (Video explicativo del sistema):
 
 [Esplink](https://www.youtube.com/watch?v=mtazgora9xE)
@@ -85,7 +104,8 @@ cables por the energy (5 volts and gnd) and one cable for the data TTL. The rece
 
 **Agregando una Impresora**
 
-La impresora esc/pos es epson. El modelo es TM88II y ahora mismo está descontinuadoa pero para mi aplicación es perfecta porque solo necesito imprimir códigos de barras con el número de folio y algo de texto.
+La impresora esc/pos es epson. El modelo es TM88II y ahora mismo está descontinuada pero para mi aplicación es perfecta porque solo necesito imprimir códigos de barras con el número de folio y algo de texto. Este modelo de impresora ya no es tan nuevo y sin embargo imprime facilmente codigos de barras
+en estandar EAN13. EAN13 es facil de generar desde un microcontrolador o una app.
 
 De hecho, con este proyecto es posible utilizar cualquier impresora esc pos. El requerimiento es solo que el puerto sea serial, ya sea  TTL o RS232. Si es RS232, agregando el módulo de cambio de niveles se puede conectar. La interfaz entre el esp8266 y la impresora es solo dicho modulo que ya  viene con conector db9 y, por el otro lado, solo necesita dos cables para la energía (5 voltios y tierra) y un cable para los datos TTL. La recepción desde la impresora es opcional. Yo utilizo la configuración de cable nulo. Esto para no tener la necesidad de administrar el protocolo de protocolo de enlace DSR/DTR.
 
